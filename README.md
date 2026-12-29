@@ -37,3 +37,5 @@
 ## 适用范围
 
 当前提示词针对 Windows 上通过 MSIX / WindowsApps 安装的 OpenAI Codex 桌面端，并假设系统存在 `chatgpt-desktop.exe` 执行别名。不同版本的 Codex、PowerShell 或 Windows 沙箱实现可能需要先做只读检查，再按实际结果调整。
+
+喜欢请给我点个star~
